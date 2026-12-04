@@ -13,4 +13,4 @@ RUN apk add --no-cache ca-certificates tzdata
 COPY --from=builder /out/magpie /usr/local/bin/magpie
 
 EXPOSE 8080
-CMD ["magpie", "serve", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["magpie", "serve", "--web=0.0.0.0:8080"]
